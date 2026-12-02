@@ -6,6 +6,13 @@
 */
 const POSTS = [
   {
+    slug: "brasileiros-na-irlanda-patrimonio-no-brasil",
+    titulo: "Brasileiros na Irlanda: como começar um patrimônio no Brasil sem precisar voltar",
+    resumo: "Euro a R$ 6,06, parcela em reais e custos sem letra miúda: quanto um consórcio de imóvel pesa no salário de quem vive na Irlanda.",
+    tag: "Irlanda",
+    data: "2026-12-01"
+  },
+  {
     slug: "brasileiro-no-exterior-pode-fazer-consorcio-de-imovel",
     titulo: "Brasileiro que mora fora pode fazer consórcio de imóvel? CPF, renda e procuração",
     resumo: "O passo a passo para quem mora nos EUA ou na Europa: CPF regular, adesão online, parcelas em reais, comprovação de renda e escritura por procuração.",
