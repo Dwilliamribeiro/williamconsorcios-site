@@ -6,6 +6,13 @@
 */
 const POSTS = [
   {
+    slug: "morando-no-reino-unido-imovel-no-brasil-salario-em-libra",
+    titulo: "Mora no Reino Unido? Quanto crédito de imóvel no Brasil o seu salário em libra sustenta",
+    resumo: "Libra a R$ 7,27: quanto uma parcela de consórcio de imóvel pesa no salário britânico, os custos reais e os documentos de renda que costumam pedir.",
+    tag: "Reino Unido",
+    data: "2026-12-03"
+  },
+  {
     slug: "brasileiros-na-irlanda-patrimonio-no-brasil",
     titulo: "Brasileiros na Irlanda: como começar um patrimônio no Brasil sem precisar voltar",
     resumo: "Euro a R$ 6,06, parcela em reais e custos sem letra miúda: quanto um consórcio de imóvel pesa no salário de quem vive na Irlanda.",
