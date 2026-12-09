@@ -6,6 +6,13 @@
 */
 const POSTS = [
   {
+    slug: "comprar-casa-em-portugal-ou-no-brasil-ganhando-em-euro",
+    titulo: "Comprar casa em Portugal ou no Brasil? O que pesa para quem ganha em euro",
+    resumo: "Entrada de cerca de € 27 mil, taxa de esforço de 45% e Euribor: o que pesa em Portugal e como fica um consórcio de imóvel no Brasil pago em reais.",
+    tag: "Portugal",
+    data: "2026-12-08"
+  },
+  {
     slug: "morando-no-reino-unido-imovel-no-brasil-salario-em-libra",
     titulo: "Mora no Reino Unido? Quanto crédito de imóvel no Brasil o seu salário em libra sustenta",
     resumo: "Libra a R$ 7,27: quanto uma parcela de consórcio de imóvel pesa no salário britânico, os custos reais e os documentos de renda que costumam pedir.",
