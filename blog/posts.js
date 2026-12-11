@@ -6,6 +6,13 @@
 */
 const POSTS = [
   {
+    slug: "quanto-custa-mandar-euro-para-o-brasil",
+    titulo: "Quanto custa mandar euro para o Brasil? IOF, spread e como pagar menos",
+    resumo: "Espanha, Itália ou Alemanha: onde está o custo de cada remessa em euro, como comparar pelo VET e como transformar o envio mensal em patrimônio.",
+    tag: "Europa",
+    data: "2026-12-10"
+  },
+  {
     slug: "comprar-casa-em-portugal-ou-no-brasil-ganhando-em-euro",
     titulo: "Comprar casa em Portugal ou no Brasil? O que pesa para quem ganha em euro",
     resumo: "Entrada de cerca de € 27 mil, taxa de esforço de 45% e Euribor: o que pesa em Portugal e como fica um consórcio de imóvel no Brasil pago em reais.",
