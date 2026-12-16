@@ -6,6 +6,13 @@
 */
 const POSTS = [
   {
+    slug: "saida-fiscal-comprar-imovel-consorcio-no-brasil",
+    titulo: "Fez a saída fiscal? Você ainda pode comprar imóvel e fazer consórcio no Brasil",
+    resumo: "CPF, conta de não residente, impostos e consórcio: o que muda e o que continua igual para quem mora nos EUA e já deu (ou vai dar) saída fiscal.",
+    tag: "EUA",
+    data: "2026-12-15"
+  },
+  {
     slug: "quanto-custa-mandar-euro-para-o-brasil",
     titulo: "Quanto custa mandar euro para o Brasil? IOF, spread e como pagar menos",
     resumo: "Espanha, Itália ou Alemanha: onde está o custo de cada remessa em euro, como comparar pelo VET e como transformar o envio mensal em patrimônio.",
