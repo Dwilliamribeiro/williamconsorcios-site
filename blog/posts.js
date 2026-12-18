@@ -6,6 +6,13 @@
 */
 const POSTS = [
   {
+    slug: "voltar-ao-brasil-comprar-casa-ganhando-em-euro",
+    titulo: "Vai voltar ao Brasil em 2027? Como planejar a casa própria enquanto ainda ganha em euro",
+    resumo: "Parcela, lance, mudança e imposto na chegada: o que dá para adiantar em Portugal, e o que não dá para prometer, antes de voltar com a casa encaminhada.",
+    tag: "Portugal",
+    data: "2026-12-17"
+  },
+  {
     slug: "saida-fiscal-comprar-imovel-consorcio-no-brasil",
     titulo: "Fez a saída fiscal? Você ainda pode comprar imóvel e fazer consórcio no Brasil",
     resumo: "CPF, conta de não residente, impostos e consórcio: o que muda e o que continua igual para quem mora nos EUA e já deu (ou vai dar) saída fiscal.",
