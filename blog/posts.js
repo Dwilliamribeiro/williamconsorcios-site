@@ -6,6 +6,13 @@
 */
 const POSTS = [
   {
+    slug: "consorcio-sem-juros-parcela-sobe-incc-taxa-de-administracao",
+    titulo: "Consórcio não tem juros, mas a parcela sobe? Entenda o INCC e a taxa de administração",
+    resumo: "Taxa de administração, fundo de reserva, correção pelo INCC e lance: o custo real do consórcio de imóvel, com a parcela em reais, dólar, euro e libra.",
+    tag: "Geral",
+    data: "2026-12-22"
+  },
+  {
     slug: "voltar-ao-brasil-comprar-casa-ganhando-em-euro",
     titulo: "Vai voltar ao Brasil em 2027? Como planejar a casa própria enquanto ainda ganha em euro",
     resumo: "Parcela, lance, mudança e imposto na chegada: o que dá para adiantar em Portugal, e o que não dá para prometer, antes de voltar com a casa encaminhada.",
