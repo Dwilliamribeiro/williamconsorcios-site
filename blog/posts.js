@@ -6,6 +6,13 @@
 */
 const POSTS = [
   {
+    slug: "credito-habitacao-negado-portugal-consorcio-imovel-brasil",
+    titulo: "Banco negou seu crédito em Portugal? Veja o caminho do consórcio de imóvel no Brasil",
+    resumo: "Seus direitos se o banco disser não, a taxa de esforço de 45% e quanto uma parcela de consórcio de imóvel no Brasil pesa no salário em euro.",
+    tag: "Portugal",
+    data: "2026-12-24"
+  },
+  {
     slug: "consorcio-sem-juros-parcela-sobe-incc-taxa-de-administracao",
     titulo: "Consórcio não tem juros, mas a parcela sobe? Entenda o INCC e a taxa de administração",
     resumo: "Taxa de administração, fundo de reserva, correção pelo INCC e lance: o custo real do consórcio de imóvel, com a parcela em reais, dólar, euro e libra.",
