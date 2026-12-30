@@ -6,6 +6,13 @@
 */
 const POSTS = [
   {
+    slug: "consorcio-imobiliario-recorde-2026-vale-a-pena-morando-fora",
+    titulo: "Consórcio imobiliário bate recorde em 2026: vale a pena para quem mora fora?",
+    resumo: "1,71 milhão de cotas de imóvel vendidas em 2026. O custo real, um exemplo em dólar, euro e libra, e quando o consórcio vale ou não vale a pena.",
+    tag: "Geral",
+    data: "2026-12-29"
+  },
+  {
     slug: "credito-habitacao-negado-portugal-consorcio-imovel-brasil",
     titulo: "Banco negou seu crédito em Portugal? Veja o caminho do consórcio de imóvel no Brasil",
     resumo: "Seus direitos se o banco disser não, a taxa de esforço de 45% e quanto uma parcela de consórcio de imóvel no Brasil pesa no salário em euro.",
