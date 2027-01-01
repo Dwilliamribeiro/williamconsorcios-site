@@ -6,6 +6,13 @@
 */
 const POSTS = [
   {
+    slug: "mandar-dinheiro-dos-eua-para-o-brasil-preciso-declarar",
+    titulo: "Mandei dinheiro dos EUA para o Brasil: preciso declarar? IOF, IRS e origem dos recursos",
+    resumo: "IOF de 0,38% na chegada, quando declarar no Brasil e no IRS, o limite de US$ 19 mil para doações e o que guardar para comprovar a origem do dinheiro.",
+    tag: "EUA",
+    data: "2026-12-31"
+  },
+  {
     slug: "consorcio-imobiliario-recorde-2026-vale-a-pena-morando-fora",
     titulo: "Consórcio imobiliário bate recorde em 2026: vale a pena para quem mora fora?",
     resumo: "1,71 milhão de cotas de imóvel vendidas em 2026. O custo real, um exemplo em dólar, euro e libra, e quando o consórcio vale ou não vale a pena.",
